@@ -1,0 +1,171 @@
+🇹🇭 CV ภาษาไทย
+
+ศิวัฒน์ แก้วหนองสังข์
+
+นักศึกษาวิทยาการคอมพิวเตอร์และนวัตกรรมการพัฒนาซอฟต์แวร์ | Full Stack Developer Intern
+
+📧 siwat.kaewnongsang@gmail.com
+
+
+
+📱 096-986-2172
+
+
+
+💻 GitHub: github.com/IbankXD
+
+
+
+🔗 LinkedIn: linkedin.com/in/ศิวัฒน์-แก้วหนองสังข์-a798a943
+
+เกี่ยวกับฉัน
+
+นักศึกษาชั้นปีที่ 4 คณะเทคโนโลยีสารสนเทศ มหาวิทยาลัยศรีปทุม สาขาวิทยาการคอมพิวเตอร์และนวัตกรรมการพัฒนาซอฟต์แวร์ มีผลการเรียนเฉลี่ย 3.56 และมีความสนใจด้าน Full Stack Development และ Web Application Development
+
+มีความรู้และประสบการณ์ในการใช้งานเทคโนโลยีด้าน Frontend และ Backend เช่น HTML, CSS, JavaScript, React, Vite และ Node.js รวมถึงการจัดการฐานข้อมูล SQL และ MongoDB และเครื่องมือสำหรับการพัฒนาซอฟต์แวร์ เช่น Git, GitHub และ Docker
+
+เป็นผู้ที่สนใจเรียนรู้เทคโนโลยีใหม่ ๆ โดยเฉพาะ Artificial Intelligence (AI) และพร้อมพัฒนาทักษะด้าน Software Development เพื่อนำความรู้ไปประยุกต์ใช้กับการทำงานจริง
+
+การศึกษา
+
+มหาวิทยาลัยศรีปทุม (Sripatum University)
+
+
+
+คณะเทคโนโลยีสารสนเทศ
+
+
+
+สาขาวิทยาการคอมพิวเตอร์และนวัตกรรมการพัฒนาซอฟต์แวร์
+
+ชั้นปีที่ 4 | คาดว่าจะสำเร็จการศึกษา 2027
+
+GPA: 3.56
+
+ทักษะด้านเทคนิค
+
+Frontend
+
+
+
+
+
+HTML, CSS
+
+
+
+JavaScript
+
+
+
+React
+
+
+
+Vite
+
+Backend
+
+
+
+
+
+Node.js
+
+Database
+
+
+
+
+
+SQL
+
+
+
+MongoDB
+
+Programming
+
+
+
+
+
+Python
+
+Tools & Technologies
+
+
+
+
+
+Git / GitHub
+
+
+
+Docker
+
+
+
+Figma
+
+ความสนใจ
+
+
+
+
+
+Full Stack Development
+
+
+
+Web Application Development
+
+
+
+Artificial Intelligence (AI)
+
+ประสบการณ์ฝึกงาน
+
+วิทยาลัยไทยบริหารธุรกิจ
+
+IT Support | 2562–2563
+
+
+
+ให้การสนับสนุนและแก้ไขปัญหาด้านเทคโนโลยีสารสนเทศแก่ผู้ใช้งาน
+
+
+
+ดูแลและแก้ไขปัญหาเบื้องต้นเกี่ยวกับคอมพิวเตอร์และอุปกรณ์ IT
+
+
+
+สนับสนุนการทำงานด้านระบบเทคโนโลยีสารสนเทศภายในองค์กร
+
+
+
+เรียนรู้การทำงานร่วมกับบุคลากรและการแก้ไขปัญหาในสภาพแวดล้อมการทำงานจริง
+
+ใบรับรอง
+
+Huawei Cloud Developer Certification – HCCDA-AI
+
+
+
+Huawei Cloud
+
+
+
+Valid Until: 21 July 2029
+
+Insights from Data and AI
+
+
+
+Code.org
+
+ภาษา
+
+ภาษาไทย: Native
+
+ภาษาอังกฤษ: Basic
