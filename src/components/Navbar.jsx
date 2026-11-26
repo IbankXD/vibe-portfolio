@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, FileText, Sparkles, Terminal, Code2, ExternalLink } from 'lucide-react';
+import { Menu, X, FileText, Code2, Sun, Moon } from 'lucide-react';
 
-export default function Navbar({ onOpenCV, onOpenReport }) {
+export default function Navbar({ onOpenCV, theme, onToggleTheme }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('hero');
@@ -11,7 +11,7 @@ export default function Navbar({ onOpenCV, onOpenReport }) {
       setScrolled(window.scrollY > 20);
 
       const sections = ['hero', 'about', 'skills', 'projects', 'experience', 'contact'];
-      const current = sections.find(section => {
+      const current = sections.find((section) => {
         const el = document.getElementById(section);
         if (el) {
           const rect = el.getBoundingClientRect();
@@ -22,16 +22,16 @@ export default function Navbar({ onOpenCV, onOpenReport }) {
       if (current) setActiveSection(current);
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const navLinks = [
     { name: 'หน้าแรก', href: '#hero', id: 'hero' },
     { name: 'เกี่ยวกับฉัน', href: '#about', id: 'about' },
-    { name: 'ทักษะ (Skills)', href: '#skills', id: 'skills' },
-    { name: 'ผลงาน (Projects)', href: '#projects', id: 'projects' },
-    { name: 'การศึกษา/ประสบการณ์', href: '#experience', id: 'experience' },
+    { name: 'ทักษะ', href: '#skills', id: 'skills' },
+    { name: 'ผลงาน', href: '#projects', id: 'projects' },
+    { name: 'ประสบการณ์', href: '#experience', id: 'experience' },
     { name: 'ติดต่อ', href: '#contact', id: 'contact' },
   ];
 
@@ -40,37 +40,41 @@ export default function Navbar({ onOpenCV, onOpenReport }) {
   };
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      scrolled ? 'bg-[#0a0d14]/90 backdrop-blur-md border-b border-cyan-500/20 shadow-lg shadow-cyan-950/20 py-3' : 'bg-transparent py-5'
-    }`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled
+          ? 'bg-slate-50/90 dark:bg-[#0F172A]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 py-3'
+          : 'bg-transparent py-5'
+      }`}
+    >
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-2 group cursor-pointer">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-black font-bold text-lg shadow-md shadow-cyan-500/30 group-hover:scale-105 transition-transform">
-              <Code2 className="w-6 h-6 text-slate-950 stroke-[2.5]" />
+          <a href="#hero" className="flex items-center gap-2.5 group cursor-pointer">
+            <div className="w-9 h-9 rounded-xl bg-sky-600 dark:bg-sky-500/15 dark:border dark:border-sky-400/30 flex items-center justify-center text-white dark:text-sky-400 transition-colors">
+              <Code2 className="w-5 h-5 stroke-[2.2]" />
             </div>
             <div className="flex flex-col">
-              <span className="font-extrabold text-lg tracking-tight text-white group-hover:text-cyan-400 transition-colors">
-                Siwat<span className="text-cyan-400">.dev</span>
+              <span className="font-bold text-base tracking-tight text-slate-900 dark:text-slate-100 group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
+                Siwat<span className="text-sky-600 dark:text-sky-400">.dev</span>
               </span>
-              <span className="text-[10px] uppercase font-mono tracking-wider text-cyan-500/80 -mt-1">
-                Full Stack & AI
+              <span className="text-[10px] uppercase font-mono tracking-wider text-slate-500 dark:text-slate-400 -mt-0.5">
+                Full Stack &amp; AI
               </span>
             </div>
           </a>
 
           {/* Desktop Nav Links */}
-          <div className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <div className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.id}
                 href={link.href}
-                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
+                className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
                   activeSection === link.id
-                    ? 'text-cyan-400 bg-cyan-950/40 border border-cyan-500/30 shadow-sm shadow-cyan-500/10'
-                    : 'text-slate-300 hover:text-white hover:bg-slate-800/50'
+                    ? 'text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-500/10'
+                    : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60'
                 }`}
               >
                 {link.name}
@@ -79,41 +83,43 @@ export default function Navbar({ onOpenCV, onOpenReport }) {
           </div>
 
           {/* Action Buttons */}
-          <div className="hidden md:flex items-center gap-3">
-            {/* Vibe Report Button */}
+          <div className="hidden md:flex items-center gap-2.5">
+            {/* Eye-friendly Theme Toggle */}
             <button
-              onClick={onOpenReport}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-purple-500/10 border border-purple-500/40 text-purple-300 hover:bg-purple-500/20 hover:border-purple-400 transition-all shadow-sm shadow-purple-500/10 cursor-pointer"
+              onClick={onToggleTheme}
+              className="p-2.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors cursor-pointer"
+              aria-label={theme === 'dark' ? 'เปลี่ยนเป็นโหมดสว่าง' : 'เปลี่ยนเป็นโหมดมืด'}
+              title={theme === 'dark' ? 'โหมดสว่าง (Light Mode)' : 'โหมดมืดถนอมสายตา (Soft Dark Mode)'}
             >
-              <Sparkles className="w-3.5 h-3.5 text-purple-400 animate-pulse" />
-              <span>Vibe Report (10 ข้อ)</span>
+              {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-700" />}
             </button>
 
             {/* CV Modal Trigger */}
             <button
               onClick={onOpenCV}
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-500 text-slate-950 hover:bg-cyan-400 transition-all shadow-md shadow-cyan-500/25 hover:shadow-cyan-500/40 cursor-pointer"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-sky-600 hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-400 text-white dark:text-slate-950 transition-colors cursor-pointer"
             >
-              <FileText className="w-3.5 h-3.5 stroke-[2.5]" />
+              <FileText className="w-4 h-4 stroke-[2.2]" />
               <span>ดู / ดาวน์โหลด CV</span>
             </button>
           </div>
 
-          {/* Mobile Menu Button */}
+          {/* Mobile Controls */}
           <div className="flex items-center gap-2 lg:hidden">
             <button
-              onClick={onOpenReport}
-              className="md:hidden p-2 rounded-lg bg-purple-500/10 text-purple-300 border border-purple-500/30 text-xs flex items-center gap-1"
-              title="Vibe Coding Report"
+              onClick={onToggleTheme}
+              className="p-2 rounded-xl bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 cursor-pointer"
+              aria-label="Toggle color theme"
             >
-              <Sparkles className="w-4 h-4 text-purple-400" />
+              {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4" />}
             </button>
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none"
+              className="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 cursor-pointer"
               aria-label="Toggle Navigation"
+              aria-expanded={isOpen}
             >
-              {isOpen ? <X className="w-6 h-6 text-cyan-400" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? <X className="w-5 h-5 text-sky-600 dark:text-sky-400" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
 
@@ -122,35 +128,28 @@ export default function Navbar({ onOpenCV, onOpenReport }) {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="lg:hidden bg-[#0c101a]/95 backdrop-blur-xl border-b border-slate-800 px-4 pt-3 pb-6 space-y-2 animate-fadeIn">
+        <div className="lg:hidden bg-white/95 dark:bg-[#162033]/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 px-4 pt-3 pb-6 space-y-1.5 animate-fadeIn shadow-lg">
           {navLinks.map((link) => (
             <a
               key={link.id}
               href={link.href}
               onClick={handleNavClick}
-              className={`block px-3 py-2 rounded-md text-base font-medium ${
+              className={`block px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${
                 activeSection === link.id
-                  ? 'text-cyan-400 bg-cyan-950/50 border-l-4 border-cyan-400'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
+                  ? 'text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-500/10'
+                  : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70'
               }`}
             >
               {link.name}
             </a>
           ))}
-          <div className="pt-4 flex flex-col gap-2 border-t border-slate-800">
+          <div className="pt-3 border-t border-slate-200 dark:border-slate-800">
             <button
               onClick={() => { setIsOpen(false); onOpenCV(); }}
-              className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold bg-cyan-500 text-slate-950 hover:bg-cyan-400 transition-colors"
+              className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold bg-sky-600 hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-400 text-white dark:text-slate-950 transition-colors cursor-pointer"
             >
               <FileText className="w-4 h-4" />
               <span>ดูและพิมพ์ CV (Resume)</span>
-            </button>
-            <button
-              onClick={() => { setIsOpen(false); onOpenReport(); }}
-              className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold bg-purple-950/60 text-purple-300 border border-purple-500/40 hover:bg-purple-900/60 transition-colors"
-            >
-              <Sparkles className="w-4 h-4 text-purple-400" />
-              <span>อ่านเบื้องหลัง Vibe Coding 10 ข้อ</span>
             </button>
           </div>
         </div>
