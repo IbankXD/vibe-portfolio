@@ -78,7 +78,7 @@ export default function CVModal({ isOpen, onClose }) {
               </div>
               <div className="text-xs space-y-1 font-mono text-slate-500 dark:text-slate-400 print:text-slate-600 shrink-0">
                 <div>GitHub: <a href="https://github.com/IbankXD" className="text-sky-600 dark:text-sky-400 underline">github.com/IbankXD</a></div>
-                <div>LinkedIn: <a href="https://linkedin.com/in/ศิวัฒน์-แก้วหนองสังข์-a798a943" className="text-sky-600 dark:text-sky-400 underline">siwat-kaewnongsang</a></div>
+                <div>LinkedIn: <a href="https://www.linkedin.com/in/siwat-kae" className="text-sky-600 dark:text-sky-400 underline">linkedin.com/in/siwat-kae</a></div>
               </div>
             </div>
           </div>

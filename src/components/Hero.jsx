@@ -90,7 +90,7 @@ export default function Hero({ onOpenCV }) {
                 <span className="text-xs font-mono">IbankXD</span>
               </a>
               <a
-                href="https://linkedin.com/in/ศิวัฒน์-แก้วหนองสังข์-a798a943"
+                href="https://www.linkedin.com/in/siwat-kae"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-2 rounded-xl calm-card hover:border-sky-400 dark:hover:border-sky-500/40 hover:text-sky-600 dark:hover:text-sky-300 transition-colors flex items-center gap-1.5"

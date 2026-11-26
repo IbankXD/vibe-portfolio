@@ -159,7 +159,7 @@ export default function Contact({ onOpenCV }) {
                   <span>GitHub</span>
                 </a>
                 <a
-                  href="https://linkedin.com/in/ศิวัฒน์-แก้วหนองสังข์-a798a943"
+                  href="https://www.linkedin.com/in/siwat-kae"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 p-3 rounded-xl calm-surface-subtle hover:border-sky-400 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors"
