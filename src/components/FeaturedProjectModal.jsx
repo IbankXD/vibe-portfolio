@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, ExternalLink, CheckCircle2, AlertTriangle, Layers, Award, Terminal, Zap } from 'lucide-react';
+import { X, ExternalLink, CheckCircle2, AlertTriangle, Layers, Award, Terminal, Zap, Globe } from 'lucide-react';
 import { Github } from './SocialIcons';
 import ParkingSimulation from './ParkingSimulation';
 
@@ -38,16 +38,28 @@ export default function FeaturedProjectModal({ isOpen, onClose }) {
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-50">
                 Smart Parking &amp; Reservation System (Car-Parking)
               </h2>
-              <a
-                href="https://github.com/IbankXD/car-parking"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg calm-surface-subtle hover:border-sky-400 text-slate-700 dark:text-slate-200 text-xs font-mono transition-colors"
-              >
-                <Github className="w-4 h-4" />
-                <span>GitHub Repo</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
+              <div className="flex items-center gap-2">
+                <a
+                  href="https://ibankxd.github.io/car-parking/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-400 text-white dark:text-slate-950 text-xs font-semibold transition-colors"
+                >
+                  <Globe className="w-3.5 h-3.5" />
+                  <span>Live Demo</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+                <a
+                  href="https://github.com/IbankXD/car-parking"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg calm-surface-subtle hover:border-sky-400 text-slate-700 dark:text-slate-200 text-xs font-mono transition-colors"
+                >
+                  <Github className="w-4 h-4" />
+                  <span>GitHub Repo</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
             </div>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
               เว็บแอปพลิเคชันบริหารจัดการลานจอดรถอัจฉริยะแบบเรียลไทม์ แก้ไขปัญหาการวนหาที่จอดรถ 

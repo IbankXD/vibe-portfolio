@@ -5,11 +5,12 @@ import {
   Car,
   Leaf,
   Utensils,
-  TrendingUp,
   Ticket,
   ShieldCheck,
   Sprout,
   Building2,
+  Coins,
+  Award,
   ArrowUpRight,
   CheckCircle2,
   Globe
@@ -24,7 +25,7 @@ export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('all');
 
   const filters = [
-    { id: 'all', label: 'ทั้งหมด (7)' },
+    { id: 'all', label: 'ทั้งหมด (8)' },
     { id: 'web', label: 'Web & Full-Stack' },
     { id: 'ai', label: 'AI & ML' },
     { id: 'web3', label: 'Blockchain & Web3' },
@@ -46,26 +47,8 @@ export default function Projects() {
       ],
       github: 'https://github.com/IbankXD/Agrishield',
       liveDemo: null,
-      badge: 'New · AI System',
+      badge: 'AI System',
       badgeStyle: 'bg-emerald-50 dark:bg-emerald-500/10 border-emerald-200 dark:border-emerald-500/25 text-emerald-700 dark:text-emerald-300'
-    },
-    {
-      title: 'StepForward (ก้าวต่อ)',
-      subtitle: 'Smart Helpdesk & Silent-Dropout Prevention',
-      category: 'web',
-      categoryLabel: 'Web & Full-Stack',
-      icon: TrendingUp,
-      description: 'ระบบติดตามและช่วยเหลือผู้เรียนรายบุคคลในโครงการนำร่อง เพื่อป้องกันปัญหาการหลุดออกจากระบบการศึกษา (Silent-Dropout) พร้อม Automated Tests (4/4 Passing) และ CI/CD ผ่าน GitHub Actions',
-      tags: ['Node.js', 'JavaScript', 'GitHub Actions CI', 'Automated Testing', 'REST API'],
-      highlights: [
-        'ระบบ Smart Helpdesk ติดตามสถานะและแจ้งเตือนกลุ่มเสี่ยงรายบุคคล',
-        'มีชุด Automated Tests ผ่านครบ 4/4 พร้อม Node.js CI Pipeline',
-        'Deploy อัตโนมัติขึ้น GitHub Pages พร้อมทดลองใช้งานจริงได้ทันที'
-      ],
-      github: 'https://github.com/IbankXD/TIIS-StepForward',
-      liveDemo: 'https://ibankxd.github.io/TIIS-StepForward/',
-      badge: 'Live Demo · CI/CD',
-      badgeStyle: 'bg-sky-50 dark:bg-sky-500/10 border-sky-200 dark:border-sky-500/25 text-sky-700 dark:text-sky-300'
     },
     {
       title: 'CookingByMe',
@@ -74,16 +57,16 @@ export default function Projects() {
       categoryLabel: 'Web & Full-Stack',
       icon: Utensils,
       description: 'เว็บแอปพลิเคชันจัดการสูตรอาหารอัจฉริยะที่ช่วยตอบโจทย์ "มีของในตู้เย็นแค่นี้ ทำอะไรกินได้บ้าง?" พร้อมโหมดช่วยทำอาหารแบบโฟกัสทีละขั้นตอน (Step-by-Step) และนาฬิกาจับเวลาในครัว',
-      tags: ['React 19', 'Vite 7', 'React Router v7', 'Bootstrap 5', 'Vercel Ready'],
+      tags: ['React 19', 'Vite 7', 'React Router v7', 'Bootstrap 5', 'GitHub Pages'],
       highlights: [
         'ค้นหาและจับคู่เมนูอาหารจากวัตถุดิบที่มีอยู่จริงในตู้เย็น',
         'โหมด Cooking Mode โฟกัสทีละขั้นตอนพร้อม Timer ในตัว',
-        'พัฒนาด้วย React 19.2 และ Vite 7.1 สมัยใหม่'
+        'พัฒนาด้วย React 19.2 และ Vite 7.1 พร้อม Deploy อัตโนมัติ'
       ],
       github: 'https://github.com/IbankXD/CookingByMe',
-      liveDemo: null,
-      badge: 'React 19 · Vite 7',
-      badgeStyle: 'bg-amber-50 dark:bg-amber-500/10 border-amber-200 dark:border-amber-500/25 text-amber-700 dark:text-amber-300'
+      liveDemo: 'https://ibankxd.github.io/CookingByMe/',
+      badge: 'Live Demo · React 19',
+      badgeStyle: 'bg-sky-50 dark:bg-sky-500/10 border-sky-200 dark:border-sky-500/25 text-sky-700 dark:text-sky-300'
     },
     {
       title: 'TicketChain',
@@ -117,8 +100,8 @@ export default function Projects() {
         'ลดความเสี่ยงทั้งฝั่งผู้ว่าจ้างและฟรีแลนซ์โดยไม่ต้องพึ่งตัวกลาง'
       ],
       github: 'https://github.com/IbankXD/csi301-freelance-escrow',
-      liveDemo: null,
-      badge: 'Smart Contract',
+      liveDemo: 'https://ibankxd.github.io/csi301-freelance-escrow/',
+      badge: 'Live DApp · Escrow',
       badgeStyle: 'bg-indigo-50 dark:bg-indigo-500/10 border-indigo-200 dark:border-indigo-500/25 text-indigo-700 dark:text-indigo-300'
     },
     {
@@ -146,15 +129,51 @@ export default function Projects() {
       categoryLabel: 'Blockchain & Web3',
       icon: Building2,
       description: 'ระบบสัญญาเช่าอสังหาริมทรัพย์และบริหารจัดการเงินมัดจำอัตโนมัติด้วย Smart Contract ลดข้อพิพาทระหว่างผู้ให้เช่าและผู้เช่า พร้อมบันทึกเงื่อนไขบนบล็อกเชน',
-      tags: ['Solidity', 'Contract ABI', 'Web3', 'HTML/JS'],
+      tags: ['Solidity', 'Contract ABI', 'Web3', 'Ethereum Sepolia'],
       highlights: [
         'จัดการสัญญาเช่าและการคืนเงินมัดจำด้วยเงื่อนไขใน Smart Contract',
         'เชื่อมต่อ ABI และหน้าเว็บอินเทอร์เฟซสำหรับทำธุรกรรมโดยตรง',
         'เพิ่มความโปร่งใสในการบริหารสัญญาเช่าอสังหาริมทรัพย์'
       ],
       github: 'https://github.com/IbankXD/csi301-smartproperty-rental',
-      liveDemo: null,
-      badge: 'Web3 · Rental',
+      liveDemo: 'https://ibankxd.github.io/csi301-smartproperty-rental/',
+      badge: 'Live DApp · Rental',
+      badgeStyle: 'bg-indigo-50 dark:bg-indigo-500/10 border-indigo-200 dark:border-indigo-500/25 text-indigo-700 dark:text-indigo-300'
+    },
+    {
+      title: 'InnovateFund Crowdfunding',
+      subtitle: 'Decentralized Crowdfunding DApp',
+      category: 'web3',
+      categoryLabel: 'Blockchain & Web3',
+      icon: Coins,
+      description: 'แพลตฟอร์มระดมทุนออนไลน์แบบกระจายศูนย์ด้วย Smart Contract จัดการเป้าหมายการระดมทุน การติดตามยอดบริจาค และการคืนเงินอัตโนมัติหากไม่ถึงเป้าอย่างโปร่งใส',
+      tags: ['Solidity', 'Crowdfunding', 'Web3', 'Ethereum Sepolia'],
+      highlights: [
+        'สร้างแคมเปญระดมทุนพร้อมกำหนดเป้าหมายและระยะเวลาบนบล็อกเชน',
+        'กลไกถอนเงินและคืนเงิน (Refund) อัตโนมัติตามเงื่อนไข Smart Contract',
+        'ตรวจสอบยอดระดมทุนและธุรกรรมได้แบบเปิดเผย'
+      ],
+      github: 'https://github.com/IbankXD/csi301-innovatefund-crowdfunding',
+      liveDemo: 'https://ibankxd.github.io/csi301-innovatefund-crowdfunding/',
+      badge: 'Live DApp · DeFi',
+      badgeStyle: 'bg-indigo-50 dark:bg-indigo-500/10 border-indigo-200 dark:border-indigo-500/25 text-indigo-700 dark:text-indigo-300'
+    },
+    {
+      title: 'SkillTrust Certificate',
+      subtitle: 'Blockchain Certificate Verification DApp',
+      category: 'web3',
+      categoryLabel: 'Blockchain & Web3',
+      icon: Award,
+      description: 'ระบบออกและตรวจสอบความถูกต้องของใบประกาศนียบัตรบนบล็อกเชน ป้องกันการปลอมแปลงวุฒิการศึกษาและใบรับรองทักษะ พร้อมยืนยันตัวตนผู้ออกเอกสารได้ทันที',
+      tags: ['Solidity', 'Verification', 'Web3', 'Ethereum Sepolia'],
+      highlights: [
+        'ออกใบรับรองดิจิทัลที่บันทึกลายเซ็นและแฮชบน Smart Contract',
+        'ตรวจสอบความถูกต้องของใบรับรองได้ทันทีโดยไม่พึ่งฐานข้อมูลกลาง',
+        'ลดปัญหาการปลอมแปลงเอกสารสำคัญและวุฒิการศึกษา'
+      ],
+      github: 'https://github.com/IbankXD/csi301-skilltrust-certificate',
+      liveDemo: 'https://ibankxd.github.io/csi301-skilltrust-certificate/',
+      badge: 'Live DApp · Verify',
       badgeStyle: 'bg-indigo-50 dark:bg-indigo-500/10 border-indigo-200 dark:border-indigo-500/25 text-indigo-700 dark:text-indigo-300'
     }
   ];
@@ -177,7 +196,7 @@ export default function Projects() {
             ผลงานที่ลงมือพัฒนาจริงบน GitHub
           </h2>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-            รวบรวมโปรเจกต์ล่าสุดทั้งด้าน Full-Stack Web, Explainable AI และ Blockchain DApps พร้อม Case Study เจาะลึก
+            รวบรวมโปรเจกต์ล่าสุดทั้งด้าน Full-Stack Web, Explainable AI และ Blockchain DApps พร้อมลิงก์ Live Demo ให้ทดลองใช้งานจริง
           </p>
         </div>
 
@@ -192,7 +211,7 @@ export default function Projects() {
             </div>
             <div className="flex items-center gap-2 text-xs font-mono text-emerald-600 dark:text-emerald-400">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Interactive Demo Available</span>
+              <span>Live Demo &amp; Interactive Simulator</span>
             </div>
           </div>
 
@@ -246,13 +265,23 @@ export default function Projects() {
               </div>
 
               {/* Action Buttons */}
-              <div className="flex flex-wrap gap-3 pt-2">
-                <button
-                  onClick={() => setIsModalOpen(true)}
+              <div className="flex flex-wrap gap-2.5 pt-2">
+                <a
+                  href="https://ibankxd.github.io/car-parking/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-sky-600 hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-400 text-white dark:text-slate-950 transition-colors cursor-pointer"
                 >
-                  <span>เจาะลึก Case Study 6 มิติ</span>
+                  <Globe className="w-4 h-4" />
+                  <span>Live Demo</span>
                   <ArrowUpRight className="w-4 h-4" />
+                </a>
+
+                <button
+                  onClick={() => setIsModalOpen(true)}
+                  className="flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold calm-card hover:border-sky-400 dark:hover:border-sky-500/50 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                >
+                  <span>Case Study 6 มิติ</span>
                 </button>
 
                 <button
@@ -260,7 +289,7 @@ export default function Projects() {
                   className="flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold calm-card hover:border-sky-400 dark:hover:border-sky-500/50 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
                 >
                   <Car className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                  <span>{showInlineSimulator ? 'ซ่อนการจำลอง' : 'ทดลองใช้ Live Demo'}</span>
+                  <span>{showInlineSimulator ? 'ซ่อนการจำลอง' : 'Mini Simulator'}</span>
                 </button>
 
                 <a
@@ -316,7 +345,7 @@ export default function Projects() {
                 </div>
 
                 <p className="text-xs text-slate-500 dark:text-slate-400 text-center">
-                  กดปุ่ม "ทดลองใช้ Live Demo" เพื่อทดสอบเลือกช่องจอดและออกบัตร QR ได้ทันที
+                  เปิดใช้งานจริงผ่านปุ่ม "Live Demo" หรือทดสอบจองผ่าน "Mini Simulator"
                 </p>
               </div>
             </div>
@@ -431,7 +460,7 @@ export default function Projects() {
                       href={project.liveDemo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 dark:bg-sky-500/10 hover:bg-sky-100 dark:hover:bg-sky-500/20 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-500/25 transition-colors"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 dark:bg-sky-500/10 hover:bg-sky-100 dark:hover:bg-sky-500/20 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-500/25 transition-colors"
                     >
                       <Globe className="w-3.5 h-3.5" />
                       <span>Live Demo</span>

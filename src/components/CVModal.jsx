@@ -176,13 +176,13 @@ export default function CVModal({ isOpen, onClose }) {
               </div>
               <div>
                 <div className="flex justify-between items-center font-bold text-slate-900 dark:text-white print:text-slate-900">
-                  <span>StepForward (TIIS) &amp; CookingByMe</span>
-                  <span className="text-sky-600 dark:text-sky-400 font-mono text-[11px]">React 19, Node.js, GitHub Actions CI</span>
+                  <span>CookingByMe — Smart Recipe &amp; Kitchen Assistant</span>
+                  <span className="text-sky-600 dark:text-sky-400 font-mono text-[11px]">React 19, Vite 7, React Router v7</span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 print:text-slate-700 mt-0.5">
                   {lang === 'th'
-                    ? 'ระบบ Smart Helpdesk ป้องกันการหลุดระบบการศึกษาพร้อม Automated Tests และเว็บช่วยทำอาหารจากวัตถุดิบในตู้เย็น'
-                    : 'Smart helpdesk with automated CI testing and a React 19 smart recipe assistant with step-by-step kitchen timer.'}
+                    ? 'เว็บแอปพลิเคชันจัดการสูตรอาหารจากวัตถุดิบในตู้เย็น พร้อมโหมดช่วยทำอาหารทีละขั้นตอนและนาฬิกาจับเวลาในครัว'
+                    : 'React 19 smart recipe assistant matching fridge ingredients with step-by-step cooking mode and built-in kitchen timer.'}
                 </p>
               </div>
               <div>
